@@ -1,0 +1,102 @@
+{
+  "scripts": [
+    {
+      "name": "Fly {Fe Gui V3}",
+      "desc": "Click For To Load Script",
+      "url": "https://vss.pandauth.com/kv/b31ecc7a9bf628ac",
+      "category": "Script"
+    },
+    {
+      "name": "ShiftLock",
+      "desc": "Click For To Load Script",
+      "url": "https://pastebin.com/raw/bKMz1DdF",
+      "category": "Script"
+    },
+    {
+      "name": "Keyboard",
+      "desc": "Click For To Load Script",
+      "url": "https://raw.githubusercontent.com/Bysuskhmerops62/script-/refs/heads/main/VirtualKeyboard.lua.txt",
+      "category": "Script"
+    },
+    {
+      "name": "Fe Invisible",
+      "desc": "Click For To Load Script",
+      "url": "https://pastebin.com/raw/3Rnd9rHf",
+      "category": "Script"
+    },
+    {
+      "name": "Fps Boost",
+      "desc": "Click For To Load Script",
+      "url": "https://raw.githubusercontent.com/UhGbaaaa/Script-Roblox-New/refs/heads/main/Fps%20boost%202024",
+      "category": "Script"
+    },
+    {
+      "name": "Wallhop",
+      "desc": "Click For To Load Script",
+      "url": "https://raw.githubusercontent.com/aceurss/AcxScripter/refs/heads/main/FakeWallHopScript",
+      "category": "Script"
+    },
+    {
+      "name": "Aimbot",
+      "desc": "Click For To Load Script",
+      "url": "https://raw.githubusercontent.com/DanielHubll/DanielHubll/refs/heads/main/Aimbot%20Mobile",
+      "category": "Script"
+    },
+    {
+      "name": "Teleport Player",
+      "desc": "Click For To Load Script",
+      "url": "https://raw.githubusercontent.com/Infinity2346/Tect-Menu/main/Teleport%20Gui.lua",
+      "category": "Script"
+    },
+    {
+      "name": "FE Lag Switch",
+      "desc": "Click For To Load Script",
+      "url": "https://raw.githubusercontent.com/0Ben1/fe/main/Protected%20-%202023-05-28T225112.055.lua.txt",
+      "category": "Script"
+    },
+    {
+      "name": "Anti AFK",
+      "desc": "It will run once every minute.",
+      "url": "https://raw.githubusercontent.com/bysuskhmerofficial/HelloKitty/refs/heads/main/antiafk.exe",
+      "category": "Script"
+    },
+    {
+      "name": "Anti Fling",
+      "desc": "Click For To Load Script",
+      "url": "https://raw.githubusercontent.com/bysuskhmerofficial/HelloKitty/refs/heads/main/antifling.exe",
+      "category": "Script"
+    },
+    {
+      "name": "Dhelirium Admin",
+      "desc": "Click For To Load Script",
+      "url": "https://raw.githubusercontent.com/Dhelann/Dhelirium/refs/heads/main/source.luau",
+      "category": "Script Hub"
+    },
+    {
+      "name": "explorer",
+      "desc": "Click For To Load Script",
+      "url": "https://raw.githubusercontent.com/infyiff/backup/main/dex.lua",
+      "category": "Script Hub"
+    },
+    {
+      "name": "Infinite Yield",
+      "desc": "Click For To Load Script",
+      "url": "https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source",
+      "category": "Script Hub"
+    },
+    {
+      "name": "GhostPlayer",
+      "desc": "There are currently some issues. We’re working on fixing them.",
+      "url": "https://raw.githubusercontent.com/GhostPlayer352/Test4/main/GhostHub",
+      "category": "Script Hub",
+      "locked": true
+    },
+    {
+      "name": "Swamp Monster Hub",
+      "desc": "There are currently some issues. We’re working on fixing them.",
+      "url": "https://pastefy.app/2tC7nRAK/raw",
+      "category": "Script Hub",
+      "locked": true
+    }
+  ]
+}
